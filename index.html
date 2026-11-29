@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProjectHub - Submission Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">ProjectHub</div>
+        <p>Cloud-Based Student Project Submission Portal</p>
+    </header>
+
+    <nav>
+        <a href="#">Dashboard</a>
+        <a href="#submit">Submit Project</a>
+        <a href="#projects">My Projects</a>
+    </nav>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h1>Welcome to ProjectHub</h1>
+            <p>Submit, track and manage your academic projects easily.</p>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h3>Total Projects</h3>
+                <p id="totalProjects">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Under Review</h3>
+                <p id="reviewProjects">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Approved</h3>
+                <p id="approvedProjects">0</p>
+            </div>
+        </section>
+
+        <section class="form-section" id="submit">
+            <h2>Submit a Project</h2>
+
+            <form id="projectForm">
+
+                <input type="text" id="title"
+                    placeholder="Project Title" required>
+
+                <input type="text" id="course"
+                    placeholder="Course / Subject" required>
+
+                <input type="text" id="faculty"
+                    placeholder="Faculty Name" required>
+
+                <select id="projectType" required>
+                    <option value="">Select Project Type</option>
+                    <option>Mini Project</option>
+                    <option>Major Project</option>
+                    <option>Assignment</option>
+                    <option>Research</option>
+                </select>
+
+                <textarea id="description"
+                    placeholder="Project Description" required></textarea>
+
+                <input type="file" id="projectFile">
+
+                <button type="submit">Submit Project</button>
+
+            </form>
+        </section>
+
+        <section id="projects">
+            <h2>My Submitted Projects</h2>
+            <div id="projectList"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>ProjectHub | Developed by Sarthak Verma</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
